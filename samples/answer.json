@@ -1,0 +1,1 @@
+{"answer":"The service uses TLS encryption. It stores passwords in plain text.","sources":["TLS encryption protects data in transit.","Passwords are stored using salted password hashing."]}\n
